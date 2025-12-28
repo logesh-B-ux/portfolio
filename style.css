@@ -1,0 +1,293 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: black;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    color: white;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background-image: url("image/Untitled\ design\ \(6\).png");
+    background-position: center;
+    background-size: cover;
+}
+.logo{
+    width: 16%;
+    height: 10vh;
+}
+.content{
+    padding: 10px 10%;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 10px 20px;
+    
+}
+nav ul li a{
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    position: relative;
+}
+nav ul li a::after{
+    content: "";
+    width: 0;
+    height: 3px;
+    background: red;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    transition: 0.5s;
+}
+nav ul li a:hover::after{
+    width: 100%;
+}
+.header{
+    color: white;
+    margin-top: 18%;
+    font-size: 30px;
+}
+
+/*--------About---------*/
+
+.aboutme{
+    display: flex;
+    padding: 80px 8%;
+}
+.abtimg{
+    height: 100vh;
+    width: 420px;
+    border-radius: 18px;
+    flex-basis: 35%;
+}
+.sub{
+    font-size: 50px;
+    font-weight: 600;
+    flex-basis: 60%;
+    margin-left: 16px;
+}
+.abouthead{
+    margin-left: 40px;
+}
+.tabtitles{
+    display: flex;
+    margin: 20px 0 30px;
+}
+.tablinks{
+    margin-right: 50px;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+}
+.tablinks::after{
+    content: "";
+    width: 0px;
+    height: 3px;
+    background-color: red;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    transition: 0.5s;
+}
+.tablinks.activelink::after{
+    width: 50%;
+}
+.tabcontent ul {
+    padding-left: 0;
+    margin-left: 0;
+    list-style: none;
+    
+}
+.tabcontent li{
+    text-align: left;
+    margin-bottom: 10px;
+}
+.tabcontent ul li span{
+    color: red;
+    font-size: 16px;
+
+}
+.tabcontent{
+    display: none;
+}
+.tabcontent.activetab{
+    display: block;
+}
+/*-------service-----------*/
+
+.service{
+    padding: 30px 0;
+
+}
+.servicecontainer h1{
+    font-size: 60px;
+}
+.servicelist{
+    display: grid;
+    grid-template-columns: repeat(auto-fit , minmax(250px,1fr));
+    gap: 40px;
+}
+.servicelist div{
+    padding: 30px;
+    background: #262626;
+    font-size: 16px;
+    border-radius: 6px;
+    transition: background 0.5s, transform 0.5s;
+}
+.servicelist div i{
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+.servicelist div h2{
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+.servicelist div a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 12px;
+    margin-top: 10px;
+    display: inline-block;
+}
+.servicelist div:hover{
+    background: red;
+    transform: translateY(-10px);
+}
+
+/*---------portfolio----------*/
+.portfolio{
+    padding: 50px 0px;
+}
+.worklist{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 40px;
+    margin-top: 50px;
+}
+.work{
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+.work img{
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+    transition: transform 0.5s;
+}
+.layer h3{
+    font-size: 32px;
+}
+.layer p{
+    font-size: 18px;
+}
+.layer{
+    width: 100%;
+    height:100%;
+    background: linear-gradient(rgba(0,0,0,.6),#ff004f);
+    border-radius: 10px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    transition: height 0.5s;
+}
+.work:hover img{
+    transform: scale(1.1);
+}
+.btn{
+    display: block;
+    margin: 50px auto;
+    width: fit-content;
+    border: 1px solid #ff004f;
+    padding: 14px 50px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: background 0.5s;
+}
+.btn:hover{
+    background: #ff004f;
+}
+
+/*------------contact---------------*/
+.row{
+    display: flex;
+}
+.conleft{
+    flex-basis: 35%;
+}
+.conright{
+    flex-basis: 60%;
+}
+.conleft p{
+    margin-top: 30px;
+}
+.conleft p i{
+    color: #ff004f;
+    margin-right: 15px;
+    font-size: 22px;
+}
+.social{
+    margin-top: 30px;
+}
+.social a{
+    text-decoration: none;
+    font-size: 30px;
+    margin-left: 15px;
+    color: #abababab;
+    display: inline-block;
+    transition: transform 0.5s;
+}
+.social a:hover{
+    color: #ff004f;
+    transform: translateY(-5px);
+}
+.btn.btn2{
+    display: inline-block;
+    background: #ff004f;
+}
+.conright form{
+    width: 100%;
+}
+form input,form textarea{
+    width: 100%;
+    border: 0;
+    background: #262626;
+    padding: 15px;
+    margin: 15px 0;
+    font-size: 18px;
+    border-radius: 6px;
+}
+.copyright{
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+    background: #262626;
+    font-weight: 300;
+    margin-top: 20px;
+
+}
+.me{
+    font-size: 50px;
+}
+
+/*---------------------css for small screen--------------------*/

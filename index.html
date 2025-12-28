@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/b336fb6e3c.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container" id="header">
+        <div class="content">
+            <nav>
+                <img src="image/logo 2.jpg" class="logo">
+                <ul>
+                     <li><a href="#header">Home</a></li>
+                     <li><a href="#about">About</a></li>
+                     <li><a href="#serve">Services</a></li>
+                     <li><a href="#port">Portfolio</a></li>
+                     <li><a href="#cont">Contact</a></li>
+               </ul>
+           </nav>
+           <div class="header">
+               <p>Full stack Developer</p>
+               <h1>Hi,I'm <span style="color: red;">Logesh B</span><br>From Tiruppur</h1>
+           </div>
+        </div>
+    </div>
+<!-------About------->
+    <div class="About" id="about">
+        <div class="aboutme">
+            <div class="aboutimg">
+                <img src="image/portfolio image 4.jpg" class="abtimg">
+            </div>
+            <div class="abouthead">
+                <h1 class="sub">About Me</h1>
+                <p>I’m Logesh, a 2nd-year CSE student passionate about programming and software development. I have a solid foundation in Java, JavaScript, HTML, CSS, and Python, and I enjoy creating interactive web applications and solving coding problems.
+
+I have worked on beginner-to-intermediate projects such as web pages and logic-based programs, which helped me understand real-world development practices. My goal is to grow into a full-stack developer and contribute to impactful software solutions.
+
+I’m always eager to learn, improve, and take on new challenges in the tech field.</p>
+                <div class="tabtitles">
+                    <p class="tablinks activelink" onclick="opentab('skills',this)">Skills</p>
+                    <p class="tablinks" onclick="opentab('experience',this)">Project Experience</p>
+                    <p class="tablinks" onclick="opentab('education',this)">Education</p>
+                </div>
+                <div class="tabcontent activetab" id="skills">
+                    <ul>
+                        <li><span>Languages</span><br>Java , Python</li>
+                        <li><span>Frontend</span><br>HTML , CSS , Javascript</li>
+                        <li><span>Concepts</span><br>OOP , DOM , Basic DSA</li>
+                    </ul>
+                </div>
+                <div class="tabcontent" id="experience">
+                    <ul>
+                        <li><span>Built a To-Do List application using</span><br>HTML,CSS,javascript with CRUD operation</li>
+                        <li><span>Created interactive pages like</span><br>Login forms,Calculator and validation system</li>
+                        <li><span>Practiced clean code</span><br>DOM mani[pulation and responsive design</li>
+                    </ul>
+                </div>
+                <div class="tabcontent" id="education">
+                    <ul>
+                        <li><span>B.E Computer Science Engineering(2024 - 2028)</span><br>Nandha college of Technology</li>
+                        <li><span>Higher Secondary(2023 - 2024)</span><br>NVB Matric Hr sec school</li>
+                        <li><span>SSLC(10th)(2021 - 2022)</span><br>MNCC Matric School</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!------service----->
+    <div class="service" id="serve">
+        <div class="servicecontainer">
+            <h1>My Services</h1>
+            <div class="servicelist">
+                <div>
+                     <i class="fa-solid fa-code"></i>
+                     <h2>Frontend Web development</h2>
+                     <p>I create clean, responsive and user-friendly websites using HTML, CSS and Javascript.Ifocus on simple UI ,good layout and smooth user experience</p>
+                     <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop"></i>
+                     <h2>Responsive Website design</h2>
+                     <p>I design websites that work well on mobile, tablet, and desktop devices using modern CSS techniques</p>
+                     <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-computer"></i>
+                     <h2>Java Programming Solutions</h2>
+                     <p>I build java programs for problem-solving, data structures and basic applications. I can help with logical coding and console-based projects</p>
+                     <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!--------portfolio--------->
+    <div class="portfolio" id="port">
+        <div class="sub">
+            <h2>My Work</h2>
+            <div class="worklist">
+                <div class="work">
+                    <img src="image/portfolio image 6.jpg">
+                    <div class="layer">
+                        <h3>Student Management System</h3>
+                        <p>A core Java-based application to manage student records efficiently</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+                 <div class="work">
+                    <img src="image/portfolio image 7.jpg">
+                    <div class="layer">
+                        <h3>Expense Tracker</h3>
+                        <p>A full-stack web application to manage daily expenses efficiently</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+                 <div class="work">
+                    <img src="image/portfolio image 8.jpg">
+                    <div class="layer">
+                        <h3>Movie Recommendation System</h3>
+                        <p>An application that Recommends Movies based on user preferences using API integration</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See More</a>
+        </div>
+    </div>
+
+<!-----------contact------------->
+    <div class="contact" id="cont">
+        <div class="row">
+            <div class="conleft">
+                <h1 class="me">Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i>logeshbaskar23@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i>7418146042</p>
+                <div class="social">
+                    <a href=""><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <a href="" class=" btn btn2">Download CV</a>
+            </div>
+            <div class="conright">
+                <form >
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © Logesh.Made by Logesh.B</p>
+        </div>
+    </div>
+
+
+    <script src="script.js">
+
+    </script>
+</body>
+</html>
